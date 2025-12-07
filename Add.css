@@ -10,7 +10,6 @@ body {
   overflow-x: hidden;
 }
 
-/* ===== HEADER ===== */
 .top-header {
   position: fixed;
   top: 0;
@@ -53,7 +52,6 @@ body {
   object-fit: cover;
 }
 
-/* ===== SIDEBAR ===== */
 .sidebar {
   position: fixed;
   top: 60px;
@@ -110,10 +108,9 @@ body {
 }
 
 .sidebar nav {
-  padding-top: 40px; /* Ganti angka sesuai jarak yang kamu mau */
+  padding-top: 40px;
 }
 
-/* ===== MAIN ===== */
 .main {
   position: relative;
   margin-left: 220px;
@@ -127,7 +124,6 @@ body {
   font-family: "Spline Sans", sans-serif;
 }
 
-/* ===== FORM CARD ===== */
 .form-card {
   background: white;
   padding: 40px;
@@ -197,18 +193,12 @@ input[type="file"] {
   background: #dff1ff;
 }
 
-/* KHUSUS INPUT PHOTO */
 .form-row input[type="file"] {
   background: none !important;
   padding: 1 !important;
   height: auto;
 }
 
-/* ============================
-   RESPONSIVE ADD PRODUCT PAGE
-============================ */
-
-/* Tablet */
 @media (max-width: 1024px) {
   .form-card {
     width: 85%;
@@ -220,7 +210,6 @@ input[type="file"] {
   }
 }
 
-/* HP Landscape & Small Tablets */
 @media (max-width: 768px) {
   .sidebar {
     width: 150px;
@@ -248,7 +237,6 @@ input[type="file"] {
   }
 }
 
-/* HP Portrait */
 @media (max-width: 480px) {
   .sidebar {
     display: none;

@@ -1,8 +1,3 @@
-// ===============================
-// MODE DEMO — CARD DEFAULT + CARD TAMBAHAN
-// ===============================
-
-// ----------- TAMPILKAN CARD TAMBAHAN (tempList) --------------
 let tempList = JSON.parse(localStorage.getItem("tempList")) || [];
 
 function addTempCards() {
@@ -37,17 +32,12 @@ function addTempCards() {
 
 addTempCards();
 
-// ===============================
-// DELETE CARD (UI ONLY)
-// ===============================
 document.addEventListener("click", function (e) {
   const del = e.target.closest(".btn-delete");
   if (!del) return;
 
   const card = del.closest(".card");
 
-  // card default index: 0–2
-  // card tambahan index: mulai dari 3
   const allCards = [...document.querySelectorAll(".card")];
   const index = allCards.indexOf(card);
 
@@ -59,9 +49,6 @@ document.addEventListener("click", function (e) {
   card.remove();
 });
 
-// ===============================
-// EDIT CARD => SIMPAN DATA KE localStorage
-// ===============================
 document.addEventListener("click", function (e) {
   const edit = e.target.closest(".btn-edit");
   if (!edit) return;
@@ -84,14 +71,11 @@ document.addEventListener("click", function (e) {
   window.location.href = "Update.html";
 });
 
-// ===============================
-// TERIMA DATA UPDATE DARI Update.js
-// ===============================
 const updated = JSON.parse(localStorage.getItem("tempUpdate"));
 
 if (updated) {
   const cards = document.querySelectorAll(".card");
-  const card = cards[updated.index]; // ⭐ INI YANG PENTING
+  const card = cards[updated.index];
 
   if (card) {
     card.querySelector("h3").textContent = updated.name;
@@ -104,7 +88,6 @@ if (updated) {
     card.querySelector(".product-img").src = updated.photo;
   }
 
-  // bersihkan setelah update selesai
   localStorage.removeItem("tempUpdate");
   localStorage.removeItem("editData");
   localStorage.removeItem("oldPhoto");

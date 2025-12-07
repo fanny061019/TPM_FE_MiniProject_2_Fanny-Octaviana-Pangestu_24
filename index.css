@@ -13,17 +13,16 @@ body {
 
 .add-btn {
   display: flex;
-  align-items: center; /* bikin teks sejajar vertikal */
+  align-items: center;
   gap: 8px;
 }
 
 .add-btn img {
-  width: 20px; /* perkecil icon */
+  width: 20px;
   height: 20px;
   object-fit: contain;
 }
 
-/* HEADER PUTIH DI ATAS SIDEBAR */
 .top-header {
   position: fixed;
   top: 0;
@@ -33,11 +32,11 @@ body {
   background: #fff;
   display: flex;
   align-items: center;
-  justify-content: space-between; /* kiri & kanan */
+  justify-content: space-between;
   padding: 0 40px;
   box-sizing: border-box;
   border-bottom: 1px solid #d0d0d0;
-  z-index: 9999; /* supaya tidak ketabrak sidebar */
+  z-index: 9999;
 }
 
 .header-logo {
@@ -60,13 +59,12 @@ body {
 }
 
 .profile-img {
-  width: 60px; /* kecilkan ukuran */
+  width: 60px;
   height: 60px;
   border-radius: 50%;
   object-fit: cover;
 }
 
-/* SIDEBAR MULAI DI BAWAH HEADER */
 .sidebar {
   position: fixed !important;
   top: 60px;
@@ -85,7 +83,6 @@ body {
   width: 80%;
 }
 
-/* MAIN CONTENT */
 .main {
   position: relative;
   margin-left: 220px;
@@ -115,12 +112,11 @@ body {
   cursor: pointer;
 }
 
-/* PRODUCT CARDS */
 .products {
   margin-top: 20px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* ⭐ ALWAYS 3 CARDS PER ROW */
-  gap: 25px; /* jarak antar card */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
 }
 
 .card {
@@ -166,16 +162,14 @@ body {
   justify-content: center;
 }
 
-/* Icon edit */
 .icon-edit {
-  width: 22px; /* ubah sesuai kebutuhan */
+  width: 22px;
   height: 22px;
   object-fit: contain;
 }
 
-/* Icon delete */
 .icon-delete {
-  width: 45px; /* bebas, bisa beda dari edit */
+  width: 45px;
   height: 45px;
   object-fit: contain;
 }
@@ -199,17 +193,14 @@ body {
   box-shadow: -3px 6px 7px rgba(0, 153, 255, 0.5);
 }
 
-/* HANYA menu yang sedang active = hitam */
 .menu-item.active {
   color: black !important;
 }
 
-/* Jika pakai gambar icon (IMG) di sidebar */
 .menu-item.active img {
-  filter: none !important; /* biar icon hitam */
+  filter: none !important;
 }
 
-/* Hover tetap jalan seperti biasa */
 .menu-item:hover {
   color: black;
 }
@@ -226,7 +217,7 @@ body {
 }
 
 .sidebar nav {
-  padding-top: 40px; /* Ganti angka sesuai jarak yang kamu mau */
+  padding-top: 40px;
 }
 
 .card-body p {
@@ -237,7 +228,7 @@ body {
 }
 
 .card-body p strong {
-  width: 100px; /* label fixed width */
+  width: 100px;
   flex-shrink: 0;
 }
 
@@ -246,11 +237,6 @@ body {
   word-break: break-word;
 }
 
-/* ============================
-   RESPONSIVE INDEX PAGE
-============================ */
-
-/* Tablet - Card jadi 2 kolom */
 @media (max-width: 1024px) {
   .products {
     display: flex;
@@ -272,7 +258,6 @@ body {
   }
 }
 
-/* HP Landscape & Small Tablets */
 @media (max-width: 768px) {
   .sidebar {
     position: fixed;
@@ -295,10 +280,9 @@ body {
   }
 }
 
-/* HP Portrait */
 @media (max-width: 480px) {
   .sidebar {
-    display: none; /* Sembunyikan sidebar biar tidak sempit */
+    display: none;
   }
 
   .main {

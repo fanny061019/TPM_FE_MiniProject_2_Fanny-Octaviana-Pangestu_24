@@ -1,7 +1,3 @@
-// ==============================
-// PREFILL DATA DARI CARD YANG DIKLIK
-// ==============================
-
 const editData = JSON.parse(localStorage.getItem("editData"));
 
 if (editData) {
@@ -10,13 +6,8 @@ if (editData) {
   document.getElementById("price").value = editData.price;
   document.getElementById("desc").value = editData.desc;
 
-  // simpan foto lama supaya bisa dipakai jika user tidak upload foto baru
   localStorage.setItem("oldPhoto", editData.photo);
 }
-
-// ==============================
-// SUBMIT — UPDATE PRODUCT (MODE DEMO)
-// ==============================
 
 document.getElementById("update-form").addEventListener("submit", function (e) {
   e.preventDefault();
@@ -29,8 +20,7 @@ document.getElementById("update-form").addEventListener("submit", function (e) {
 
   const oldPhoto = localStorage.getItem("oldPhoto");
 
-  // ambil index card yang diedit
-  const index = editData.index; // ⭐ inilah index yang menentukan card mana yang harus diupdate
+  const index = editData.index;
 
   const updated = {
     index,
@@ -43,9 +33,6 @@ document.getElementById("update-form").addEventListener("submit", function (e) {
 
   const reader = new FileReader();
 
-  // ==============================
-  // JIKA USER UPLOAD FOTO BARU
-  // ==============================
   if (photoFile) {
     reader.onload = function () {
       updated.photo = reader.result;
@@ -54,12 +41,7 @@ document.getElementById("update-form").addEventListener("submit", function (e) {
       window.location.href = "index.html";
     };
     reader.readAsDataURL(photoFile);
-  }
-
-  // ==============================
-  // JIKA USER TIDAK GANTI FOTO
-  // ==============================
-  else {
+  } else {
     updated.photo = oldPhoto;
 
     localStorage.setItem("tempUpdate", JSON.stringify(updated));

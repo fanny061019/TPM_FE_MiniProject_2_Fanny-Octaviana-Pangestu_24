@@ -1,7 +1,3 @@
-// ==========================
-// MODE DEMO — ADD PRODUCT
-// ==========================
-
 document.getElementById("add-form").addEventListener("submit", function (e) {
   e.preventDefault();
 
