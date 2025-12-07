@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Spline+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- TOP HEADER (PUTIH, FULL WIDTH) -->
+    <header class="top-header">
+      <h2 class="header-logo">Fumart <span>for seller</span></h2>
+
+      <img src="Aset/user-png-33856 1.png" class="profile-img" alt="profile" />
+    </header>
+
+    <!-- SIDEBAR KIRI -->
+    <aside class="sidebar">
+      <nav>
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/material-symbols_dashboard.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Dashboard
+        </a>
+        <a class="menu-item active" href="#">
+          <img
+            src="Aset/sidebar/gridicons_product.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Products
+        </a>
+
+        <a class="menu-item" href="#">
+          <img src="Aset/sidebar/Vector.png" class="sidebar-icon" alt="" />
+          Orders
+        </a>
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/ri_settings-5-fill.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/material-symbols_help.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Help
+        </a>
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/material-symbols_feedback.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Feefback
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+      <!-- TITLE + ADD BUTTON -->
+      <div class="row-header">
+        <h1 class="title">Products</h1>
+
+        <button class="add-btn" onclick="window.location.href='Add.html'">
+          <img src="Aset/Container.png" class="add-icon" alt="" />
+          Add Product
+        </button>
+      </div>
+
+      <!-- PRODUCT LIST -->
+      <section class="products">
+        <!-- CARD TEMPLATE (EXAMPLE) -->
+        <div class="card">
+          <div class="card-header">
+            <img src="Aset/Wireless Earbuds.png" />
+            <h3>Wireless Earbuds</h3>
+          </div>
+
+          <div class="card-body">
+            <p><strong>Category:</strong> Electronics</p>
+            <p><strong>Price:</strong> $ 108</p>
+            <p>
+              <strong>Desc:</strong>
+              <span>
+                wireless earbuds delivering crisp audio and seamless Bluetooth
+                connectivity. With long-lasting battery life and noise-isolating
+                design, they offer an immersive listening experience whether
+                you're working out, commuting, or relaxing.
+              </span>
+            </p>
+          </div>
+
+          <div class="card-footer">
+            <button class="btn-edit">
+              <img src="Aset/Text.png" class="icon-edit" alt="edit" />
+            </button>
+
+            <button class="btn-delete">
+              <img
+                src="Aset/Link_margin.png"
+                class="icon-delete"
+                alt="delete"
+              />
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+          <div class="card-header">
+            <img src="Aset/Yoga Mat.png" />
+            <h3>Yoga Mat</h3>
+          </div>
+
+          <div class="card-body">
+            <p><strong>Category:</strong> Fitness</p>
+            <p><strong>Price:</strong> $ 30</p>
+            <p>
+              <strong>Desc:</strong
+              ><span>
+                A durable, non-slip yoga mat designed for stability and comfort.
+                Its cushioned surface supports your joints during stretching,
+                balance training, and high-intensity workouts. Lightweight and
+                easy to carry, perfect for home practice or studio sessions.
+              </span>
+            </p>
+          </div>
+
+          <div class="card-footer">
+            <button class="btn-edit">
+              <img src="Aset/Text.png" class="icon-edit" alt="edit" />
+            </button>
+
+            <button class="btn-delete">
+              <img
+                src="Aset/Link_margin.png"
+                class="icon-delete"
+                alt="delete"
+              />
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+          <div class="card-header">
+            <img src="Aset/61gj9veca2L._UY1100_ 1.png" />
+            <h3>Leather Backpack</h3>
+          </div>
+
+          <div class="card-body">
+            <p><strong>Category:</strong> Accessories</p>
+            <p><strong>Price:</strong> $ 64</p>
+            <p>
+              <strong>Desc:</strong
+              ><span>
+                stylish genuine-leather backpack crafted for everyday use.
+                Featuring multiple compartments for organized storage, it
+                combines durability, elegance, and practicality ideal for work,
+                travel, or casual outings.
+              </span>
+            </p>
+          </div>
+
+          <div class="card-footer">
+            <button class="btn-edit">
+              <img src="Aset/Text.png" class="icon-edit" alt="edit" />
+            </button>
+
+            <button class="btn-delete">
+              <img
+                src="Aset/Link_margin.png"
+                class="icon-delete"
+                alt="delete"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Product</title>
+    <link rel="stylesheet" href="Add.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Spline+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="top-header">
+      <h2 class="header-logo">Fumart <span>for seller</span></h2>
+      <img src="Aset/user-png-33856 1.png" class="profile-img" alt="profile" />
+    </header>
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <nav>
+        <a class="menu-item" href="index.html">
+          <img
+            src="Aset/sidebar/material-symbols_dashboard.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Dashboard
+        </a>
+
+        <a class="menu-item active" href="#">
+          <img
+            src="Aset/sidebar/gridicons_product.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Products
+        </a>
+
+        <a class="menu-item" href="#">
+          <img src="Aset/sidebar/Vector.png" class="sidebar-icon" alt="" />
+          Orders
+        </a>
+
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/ri_settings-5-fill.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/material-symbols_help.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Help
+        </a>
+        <a class="menu-item" href="#">
+          <img
+            src="Aset/sidebar/material-symbols_feedback.png"
+            class="sidebar-icon"
+            alt=""
+          />
+          Feedback
+        </a>
+      </div>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main">
+      <h1 class="title">Add Product</h1>
+
+      <div class="form-card">
+        <form id="add-form">
+          <div class="form-row">
+            <label>Product Name:</label>
+            <input type="text" />
+          </div>
+
+          <div class="form-row">
+            <label>Product Category:</label>
+            <input type="text" />
+          </div>
+
+          <div class="form-row">
+            <label>Price:</label>
+            <input type="number" />
+          </div>
+
+          <div class="form-row">
+            <label>Desc:</label>
+            <input type="text" />
+          </div>
+
+          <div class="form-row">
+            <label>Photo:</label>
+            <input type="file" />
+          </div>
+
+          <div class="line"></div>
+
+          <button type="submit" class="btn-submit">Add Product</button>
+        </form>
+      </div>
+    </main>
+    <script src="Add.js"></script>
+  </body>
+</html>

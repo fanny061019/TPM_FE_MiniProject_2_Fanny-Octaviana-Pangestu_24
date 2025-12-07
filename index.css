@@ -1,0 +1,320 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #dff1ff;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center; /* bikin teks sejajar vertikal */
+  gap: 8px;
+}
+
+.add-btn img {
+  width: 20px; /* perkecil icon */
+  height: 20px;
+  object-fit: contain;
+}
+
+/* HEADER PUTIH DI ATAS SIDEBAR */
+.top-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* kiri & kanan */
+  padding: 0 40px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #d0d0d0;
+  z-index: 9999; /* supaya tidak ketabrak sidebar */
+}
+
+.header-logo {
+  font-family: "Spline Sans", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  background: linear-gradient(
+    90deg,
+    rgba(143, 206, 245, 1),
+    rgba(73, 134, 219, 1)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header-logo span {
+  -webkit-text-fill-color: black;
+  font-weight: 300;
+  font-size: 20px;
+}
+
+.profile-img {
+  width: 60px; /* kecilkan ukuran */
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* SIDEBAR MULAI DI BAWAH HEADER */
+.sidebar {
+  position: fixed !important;
+  top: 60px;
+  left: 0;
+  width: 200px;
+  height: calc(100vh - 75px);
+  background: #8ed1ff;
+  padding: 20px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar-bottom {
+  position: absolute;
+  bottom: 20px;
+  width: 80%;
+}
+
+/* MAIN CONTENT */
+.main {
+  position: relative;
+  margin-left: 220px;
+  margin-top: 75px;
+  padding: 20px 40px;
+  z-index: 1;
+}
+.row-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  font-family: "Spline Sans", sans-serif;
+}
+
+.add-btn {
+  background: #0094ff;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* PRODUCT CARDS */
+.products {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ⭐ ALWAYS 3 CARDS PER ROW */
+  gap: 25px; /* jarak antar card */
+}
+
+.card {
+  width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  background: #8ed1ff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-radius: 10px 10px 0 0;
+}
+
+.card-header img {
+  width: 35px;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-footer {
+  padding: 10px 15px;
+  border-top: 1px solid #ccc;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.btn-edit,
+.btn-delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icon edit */
+.icon-edit {
+  width: 22px; /* ubah sesuai kebutuhan */
+  height: 22px;
+  object-fit: contain;
+}
+
+/* Icon delete */
+.icon-delete {
+  width: 45px; /* bebas, bisa beda dari edit */
+  height: 45px;
+  object-fit: contain;
+}
+
+.menu-item {
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-radius: 20px;
+  width: 100%;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+  margin-bottom: 10px;
+}
+
+.menu-item.active {
+  background: rgba(219, 240, 253, 1);
+  box-shadow: -3px 6px 7px rgba(0, 153, 255, 0.5);
+}
+
+/* HANYA menu yang sedang active = hitam */
+.menu-item.active {
+  color: black !important;
+}
+
+/* Jika pakai gambar icon (IMG) di sidebar */
+.menu-item.active img {
+  filter: none !important; /* biar icon hitam */
+}
+
+/* Hover tetap jalan seperti biasa */
+.menu-item:hover {
+  color: black;
+}
+
+.menu-item:hover img {
+  filter: none;
+}
+
+.sidebar-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  display: block;
+}
+
+.sidebar nav {
+  padding-top: 40px; /* Ganti angka sesuai jarak yang kamu mau */
+}
+
+.card-body p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.card-body p strong {
+  width: 100px; /* label fixed width */
+  flex-shrink: 0;
+}
+
+.card-body p span {
+  flex: 1;
+  word-break: break-word;
+}
+
+/* ============================
+   RESPONSIVE INDEX PAGE
+============================ */
+
+/* Tablet - Card jadi 2 kolom */
+@media (max-width: 1024px) {
+  .products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    width: 45%;
+  }
+
+  .sidebar {
+    width: 180px;
+  }
+
+  .main {
+    margin-left: 180px;
+  }
+}
+
+/* HP Landscape & Small Tablets */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    width: 150px;
+  }
+
+  .main {
+    margin-left: 150px;
+    padding: 20px;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .row-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+/* HP Portrait */
+@media (max-width: 480px) {
+  .sidebar {
+    display: none; /* Sembunyikan sidebar biar tidak sempit */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .top-header {
+    padding: 0 15px;
+  }
+
+  .header-logo {
+    font-size: 18px;
+  }
+}
